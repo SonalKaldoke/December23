@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>flower</title>
+    <style>
+      .i {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .i img {
+        animation: full 3s ease-in-out infinite;
+      }
+      @keyframes full {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.2); /* zoom in */
+        }
+      }
+      .button {
+        display: flex;
+        justify-content: center;
+        margin-top: 30px;
+      }
+      button {
+        padding: 25px 70px;
+        font-size: 50px;
+        border-radius: 50px;
+        border: none;
+        background-color: #ffb6e6;
+        cursor: pointer;
+        transition: 0.3s;
+        font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+        animation: btn 3s ease-in-out infinite;
+      }
+      @keyframes btn {
+        0%,
+        100% {
+          transform: translate(30px, -20px);
+        }
+      }
+      button:hover {
+        background-color: rgb(224, 206, 224);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="i">
+      <img src="flower.png" height="700px" alt="" />
+    </div>
+    <div class="button">
+      <button onclick="show()">Click Here</button>
+    </div>
+    <script>
+      function show() {
+        window.location.href = "birthday.html";
+      }
+    </script>
+  </body>
+</html>

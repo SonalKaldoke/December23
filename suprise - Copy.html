@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>suprise</title>
+    <style>
+      body {
+        animation: fadein 1.2s ease;
+      }
+
+      @keyframes fadein {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      h1 {
+        font-size: 70px;
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+      }
+      body {
+        background: linear-gradient(#fa8072, #d9cdd9);
+        text-align: center;
+      }
+      .box p {
+        font-size: 40px;
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+      }
+      .box img {
+        margin-top: 40px;
+        height: 460px;
+        border: 2px solid black;
+        animation: flower 3s ease-in infinite;
+      }
+
+      @keyframes flower {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.2);
+        }
+      }
+
+      #flowerExtra {
+        display: none;
+        margin-top: 20px;
+        width: 500px;
+        height: 500px;
+        animation: reveal 2 s ease forwards;
+      }
+      @keyframes reveal {
+        0% {
+          opacity: 0;
+          transform: scale(0.5);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>And Here we go!!!</h1>
+    <div class="box">
+      <p>
+        take this flowers first and now this is time to give uuuuu the
+        supriseeee
+      </p>
+      <img src="img1.jpg" id="flower" height="400px" alt="" />
+      <a href="flower.html"></a>
+      <img src="flower.png" id="flowerExtra" />
+    </div>
+
+    <script>
+      document.getElementById("flower").addEventListener("click", function () {
+        window.location.href = "flower.html";
+      });
+    </script>
+  </body>
+</html>

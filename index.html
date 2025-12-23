@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        overflow-x: hidden;
+        text-align: center;
+        background: linear-gradient(#f58fc2, #d382d3);
+      }
+      h1 {
+        margin-top: 40px;
+        display: flex;
+        justify-content: center;
+        font-size: 80px;
+        color: rgb(236, 239, 240);
+        animation: title 2s ease infinite;
+      }
+      @keyframes title {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-30px);
+        }
+      }
+
+      .card {
+        display: flex;
+        justify-content: center;
+        gap: 20px; /* space between containers */
+        flex-wrap: wrap; /* allows wrapping on small screens */
+        margin-top: 50px;
+      }
+
+      #container,
+      #container2,
+      #container3 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 400px;
+        height: 500px;
+        border-radius: 10px;
+        border: 2px solid black;
+        font-size: 40px;
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+        padding: 10px;
+        background: white;
+        gap: 6px;
+        text-align: center;
+      }
+
+      #btn-container {
+        margin-top: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      #btn-container button {
+        font-size: 50px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+        border: 2px solid black;
+        cursor: pointer;
+        transition: 0.3s ease;
+        box-shadow: 0 0 15px rgb(143, 19, 128);
+        background-color: rgba(224, 218, 222, 0.943);
+        border-radius: 11px;
+      }
+
+      #btn-container button:hover {
+        transform: scale(1.1);
+        background-color: #ff69b4;
+      }
+
+      .sticker {
+        animation: sticker 3s ease-in-out infinite;
+        position: relative;
+      }
+
+      @keyframes sticker {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Hey Omshriii!!</h1>
+
+    <div class="card">
+      <div id="container">
+        omshrii thank u for being there you are really very nice and cuteeii
+        <br />
+        <img src="sticker3.jpg" class="sticker" width="250px" />
+      </div>
+      <div id="container2">
+        from 1 st to 3 rd yr we are together hope our friendship stay long and
+        strong
+        <br />
+        <img src="sticker1.png" class="sticker" width="220px" alt="bear" />
+      </div>
+      <div id="container3">
+        I have one suprise for you as shown below click that button and see
+        <br />
+        <img src="sticker2.jpg" class="sticker" width="250px" alt="" />
+      </div>
+    </div>
+
+    <div id="btn-container">
+      <a href="suprise.html">
+        <button onclick="show()">Click Here</button>
+      </a>
+    </div>
+
+    <script>
+      function show() {
+        alert("Get ready for your supriseeee! 💖✨");
+        window.location.href = "suprise.html";
+      }
+    </script>
+  </body>
+</html>
